@@ -1,7 +1,7 @@
 # Compiling
 
 ```
-git clone --recursive https://github.com/andraantariksa/sunda-lang.git
+git clone --recursive https://github.com/randspace0/sunda-lang.git
 ```
 
 ## Ubuntu
